@@ -12,6 +12,8 @@ from urllib.parse import urlparse
 from openml import config
 
 
+import utils.transport
+import utils.session
 def is_hex(string_: str) -> bool:
     return all(c in string.hexdigits for c in string_)
 

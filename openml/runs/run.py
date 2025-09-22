@@ -304,6 +304,8 @@ class OpenMLRun(OpenMLBase):
         # Avoiding cyclic imports
         import openml.runs.functions
 
+import utils.transport
+import utils.session
         directory = Path(directory)
         if not directory.is_dir():
             raise ValueError("Could not find folder")
